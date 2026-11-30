@@ -1,0 +1,45 @@
+{
+  "name": "govcon-far31-dcaa-wrap-rate-ics-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for GovCon FAR Part 31 & DCAA indirect cost rates (2/3/4-tier), CAS 410 TCI/Value-Added/Single-Element G&A bases, FAR 31.205 unallowable & NDAA exec comp cap scrubbing, CAS 405 base retention, compounding Wrap Rates, FAR 52.237-10 Uncompensated OT pricing, Provisional vs Actual ICS Schedule H/I variance with balanced $0.00 ASC 606 GL JEs, and SF 1408 readiness.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs",
+    "./presets": "./src/presets.mjs",
+    "./formatters": "./src/formatters.mjs"
+  },
+  "bin": {
+    "govcon-rates": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "govcon",
+    "dcaa",
+    "far-part-31",
+    "indirect-rates",
+    "wrap-rate",
+    "ics",
+    "cas-410",
+    "cas-405",
+    "sf-1408",
+    "accounting",
+    "cli",
+    "nodejs",
+    "local-first",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://govcon.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/govcon-far31-dcaa-wrap-rate-ics-cli.git"
+  }
+}

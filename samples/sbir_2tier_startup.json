@@ -1,0 +1,188 @@
+{
+  "preset": "sbir_2tier_startup",
+  "name": "SBIR Phase II Startup (2-Tier)",
+  "tagline": "Lean 2-tier Fringe + G&A structure for SBIR/STTR Phase I/II & first SF 1408 pre-award audit",
+  "inputs": {
+    "companyName": "Helios Autonomous Robotics Inc.",
+    "fiscalYear": "FY 2025",
+    "cageCode": "9HR18",
+    "tierStructure": "2-tier",
+    "gaBaseMethod": "tci",
+    "overheadBaseMode": "dl_plus_fringe",
+    "execCompCapCents": 67100000,
+    "productiveHoursPerYear": 1920,
+    "uncompensatedOtEnabled": false,
+    "uncompensatedOtHoursPerYear": 2080,
+    "directLaborOnsiteCents": 82000000,
+    "directLaborOffsiteCents": 0,
+    "indirectLaborOhOnsiteCents": 0,
+    "indirectLaborOhOffsiteCents": 0,
+    "indirectLaborMsCents": 0,
+    "indirectLaborGaCents": 19500000,
+    "directSubcontractsCents": 18000000,
+    "directMaterialsCents": 14500000,
+    "directOdcTravelCents": 3500000,
+    "costItems": [
+      {
+        "id": "s_fr1",
+        "accountCode": "6100",
+        "description": "Payroll Taxes, Startup Health Benefits & PTO",
+        "pool": "fringe",
+        "amountCents": 26400000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-6"
+      },
+      {
+        "id": "s_ga1",
+        "accountCode": "8100",
+        "description": "Co-Working Lab Space, Cloud Compute & Software",
+        "pool": "ga",
+        "amountCents": 13800000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-36"
+      },
+      {
+        "id": "s_ga2",
+        "accountCode": "8120",
+        "description": "GovCon Bookkeeping, Patent Legal & General Liability",
+        "pool": "ga",
+        "amountCents": 6800000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-33"
+      },
+      {
+        "id": "s_un1",
+        "accountCode": "9110",
+        "description": "Investor Pitch Dinner, Alcohol & Commercial Marketing Ads",
+        "pool": "ga",
+        "amountCents": 3100000,
+        "allowable": false,
+        "farCitation": "FAR 31.205-14 / 27 / 51"
+      }
+    ],
+    "laborCategories": [
+      {
+        "id": "slc1",
+        "title": "Principal Investigator (PhD Robotics)",
+        "site": "onsite",
+        "contractType": "CPFF",
+        "annualSalaryCents": 16500000,
+        "targetFeePct": 0.07,
+        "proposedHours": 1920
+      },
+      {
+        "id": "slc2",
+        "title": "Embedded Flight Software Engineer",
+        "site": "onsite",
+        "contractType": "CPFF",
+        "annualSalaryCents": 13800000,
+        "targetFeePct": 0.07,
+        "proposedHours": 1920
+      }
+    ],
+    "provisionalRates": {
+      "fringeRate": 0.28,
+      "overheadOnsiteRate": 0,
+      "overheadOffsiteRate": 0,
+      "msHandlingRate": 0,
+      "gaRate": 0.34
+    },
+    "contracts": [
+      {
+        "id": "sct1",
+        "contractNumber": "FA8649-25-P-0712",
+        "agency": "AFWERX SBIR Phase II",
+        "contractType": "CPFF",
+        "site": "onsite",
+        "directLaborCents": 74000000,
+        "subcontractsCents": 18000000,
+        "odcMaterialsCents": 18000000,
+        "fixedFeeCents": 11200000,
+        "cumulativeBilledCents": 0,
+        "autoBillAtProvisional": true
+      }
+    ],
+    "sf1408Items": [
+      {
+        "id": "sf1",
+        "criterion": "Segregation of Direct Costs from Indirect Costs",
+        "farRef": "SF 1408 Sec 2.a · FAR 31.202 / 31.203",
+        "description": "Chart of Accounts cleanly separates Direct Contract Costs (5xxx) from Fringe (6xxx), Overhead (7xxx), and G&A (8xxx) pools.",
+        "status": "pass",
+        "remediation": "Restructure QuickBooks / Costpoint / Unanet COA into dedicated 5xxx Direct, 6xxx Fringe, 7xxx OH, and 8xxx G&A ranges."
+      },
+      {
+        "id": "sf2",
+        "criterion": "Accumulation of Costs Under General Ledger Control",
+        "farRef": "SF 1408 Sec 2.b · DFARS 252.242-7006(c)(2)",
+        "description": "Job-cost subledger ties monthly to the General Ledger trial balance with zero unreconciled suspense balances.",
+        "status": "pass",
+        "remediation": "Implement mandatory month-end Job Cost-to-GL reconciliation sign-off before issuing cost-reimbursable vouchers."
+      },
+      {
+        "id": "sf3",
+        "criterion": "Logical & Consistent Indirect Cost Allocation Method",
+        "farRef": "SF 1408 Sec 2.c · CAS 410 / FAR 31.203",
+        "description": "Indirect pools (Fringe, OH, M&S, G&A) use causal-beneficial allocation bases applied consistently across all contracts and periods.",
+        "status": "pass",
+        "remediation": "Document written Indirect Cost Allocation Policy specifying 2/3/4-tier pool boundaries and CAS 410 G&A base (TCI vs Value-Added)."
+      },
+      {
+        "id": "sf4",
+        "criterion": "Daily Timekeeping System with Employee & Supervisor Sign-Off",
+        "farRef": "SF 1408 Sec 2.d · DCAA CAM 5-900",
+        "description": "All direct and indirect staff record total hours daily by project/CLIN code with immutable audit trail and supervisor approval.",
+        "status": "fail",
+        "remediation": "Deploy DCAA-compliant daily timekeeping (Unanet, TSheets/Deltek, Clockify GovCon config) with written floor-check policy."
+      },
+      {
+        "id": "sf5",
+        "criterion": "Labor Distribution System Tied to Payroll Register",
+        "farRef": "SF 1408 Sec 2.e · DFARS 252.242-7006(c)(10)",
+        "description": "Gross payroll dollars are distributed proportionally to direct contracts and indirect pools matching approved timesheets (including uncompensated OT dilution if applicable).",
+        "status": "pass",
+        "remediation": "Automate biweekly labor distribution journal entries reconciling 100% of gross wages to Form 941 payroll registers."
+      },
+      {
+        "id": "sf6",
+        "criterion": "Interim (At Least Monthly) Determination of Contract Costs",
+        "farRef": "SF 1408 Sec 2.f · FAR 16.301-3",
+        "description": "Direct and applied indirect costs are posted to the job-cost ledger at least monthly so management monitors burn vs funding.",
+        "status": "pass",
+        "remediation": "Close indirect pools monthly and post provisional indirect allocations to each contract job-cost report by business day 10."
+      },
+      {
+        "id": "sf7",
+        "criterion": "Exclusion of FAR Part 31 Unallowable Costs (31.205)",
+        "farRef": "SF 1408 Sec 2.g · FAR 31.201-6 / CAS 405",
+        "description": "Expressly unallowable costs (alcohol, entertainment, lobbying, bad debts, interest, fines, excess exec comp > NDAA cap) are segregated in 9xxx unallowable GL accounts.",
+        "status": "fail",
+        "remediation": "Create dedicated 9xxx Unallowable GL accounts, train AP/expense approvers on FAR 31.205, and retain direct unallowables in G&A base per CAS 405."
+      },
+      {
+        "id": "sf8",
+        "criterion": "Cost Identification by Contract Line Item (CLIN) & Units",
+        "farRef": "SF 1408 Sec 2.h · DFARS 252.242-7006(c)(13)",
+        "description": "Project accounting tracks direct labor, ODCs, and subcontracts down to individual CLIN / ACRN / SLIN funding levels.",
+        "status": "pass",
+        "remediation": "Configure project/task WBS codes matching exact award CLINs and ACRNs before incurring first billable hour."
+      },
+      {
+        "id": "sf9",
+        "criterion": "Segregation of Preproduction / B&P / IR&D Costs",
+        "farRef": "SF 1408 Sec 2.i · FAR 31.205-18 / CAS 420",
+        "description": "Bid & Proposal (B&P) and Independent R&D (IR&D) are tracked in separate indirect project codes within G&A rather than charged to active contracts.",
+        "status": "pass",
+        "remediation": "Establish dedicated B&P and IR&D project codes in the G&A pool with separate timesheet charge codes."
+      },
+      {
+        "id": "sf10",
+        "criterion": "Billings Reconciled to Cost Ledger & Limitation of Funds",
+        "farRef": "SF 1408 Sec 2.j · FAR 52.232-20 / 52.232-22",
+        "description": "WAWF / IPP vouchers reconcile to job-cost totals, apply current approved Provisional Billing Rates, and trigger 75% Limitation of Funds alerts.",
+        "status": "in_progress",
+        "remediation": "Implement monthly WAWF-to-Job-Cost reconciliation and automated 75% funding burn alerts for Contracting Officer notice."
+      }
+    ]
+  }
+}

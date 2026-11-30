@@ -1,0 +1,373 @@
+{
+  "preset": "dod_3tier_tci",
+  "name": "DoD Systems Eng (3-Tier · TCI)",
+  "tagline": "Classic 3-tier Fringe + Overhead + TCI G&A with full FAR 31.205 scrub & CPFF/T&M/FFP true-up",
+  "inputs": {
+    "companyName": "Aegis Federal Systems LLC",
+    "fiscalYear": "FY 2025",
+    "cageCode": "8AF42",
+    "tierStructure": "3-tier",
+    "gaBaseMethod": "tci",
+    "overheadBaseMode": "dl_plus_fringe",
+    "execCompCapCents": 67100000,
+    "productiveHoursPerYear": 1920,
+    "uncompensatedOtEnabled": false,
+    "uncompensatedOtHoursPerYear": 2160,
+    "directLaborOnsiteCents": 265000000,
+    "directLaborOffsiteCents": 115000000,
+    "indirectLaborOhOnsiteCents": 46000000,
+    "indirectLaborOhOffsiteCents": 12000000,
+    "indirectLaborMsCents": 0,
+    "indirectLaborGaCents": 48000000,
+    "directSubcontractsCents": 125000000,
+    "directMaterialsCents": 31000000,
+    "directOdcTravelCents": 19000000,
+    "costItems": [
+      {
+        "id": "c_fr1",
+        "accountCode": "6100",
+        "description": "Employer Payroll Taxes (FICA, Medicare, FUTA/SUTA)",
+        "pool": "fringe",
+        "amountCents": 41200000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-41"
+      },
+      {
+        "id": "c_fr2",
+        "accountCode": "6120",
+        "description": "Group Health, Dental, Vision & Life Insurance",
+        "pool": "fringe",
+        "amountCents": 54500000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-6(m)"
+      },
+      {
+        "id": "c_fr3",
+        "accountCode": "6140",
+        "description": "Paid Leave (PTO, Federal Holidays, Sick Leave)",
+        "pool": "fringe",
+        "amountCents": 52800000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-6(m)"
+      },
+      {
+        "id": "c_fr4",
+        "accountCode": "6160",
+        "description": "401(k) Employer Safe-Harbor Match & Workers' Comp",
+        "pool": "fringe",
+        "amountCents": 21800000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-6(j)"
+      },
+      {
+        "id": "c_oh1",
+        "accountCode": "7100",
+        "description": "Facility Lease, Utilities & SCIF Security Maintenance",
+        "pool": "overhead_onsite",
+        "amountCents": 61500000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-36"
+      },
+      {
+        "id": "c_oh2",
+        "accountCode": "7120",
+        "description": "Engineering IT Infrastructure, Cloud Dev & CMMC Licenses",
+        "pool": "overhead_onsite",
+        "amountCents": 34200000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-26"
+      },
+      {
+        "id": "c_oh3",
+        "accountCode": "7140",
+        "description": "Lab Test Equipment Depreciation & Technical Training",
+        "pool": "overhead_onsite",
+        "amountCents": 18400000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-11 / 44"
+      },
+      {
+        "id": "c_oh4",
+        "accountCode": "7190",
+        "description": "Off-Site Program Support & Field Laptop Subscriptions",
+        "pool": "overhead_offsite",
+        "amountCents": 7400000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-26"
+      },
+      {
+        "id": "c_ga1",
+        "accountCode": "8100",
+        "description": "CEO Executive Compensation (Subject to Statutory NDAA Cap)",
+        "pool": "ga",
+        "amountCents": 76500000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-6(p)",
+        "isExecCompCap": true,
+        "execCount": 1
+      },
+      {
+        "id": "c_ga2",
+        "accountCode": "8120",
+        "description": "External CPA Audit, GovCon Legal & D&O / Cyber Insurance",
+        "pool": "ga",
+        "amountCents": 21500000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-33 / 19"
+      },
+      {
+        "id": "c_ga3",
+        "accountCode": "8140",
+        "description": "Bid & Proposal (B&P) & Independent R&D (IR&D) Non-Labor",
+        "pool": "ga",
+        "amountCents": 16200000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-18 / CAS 420"
+      },
+      {
+        "id": "c_ga4",
+        "accountCode": "8160",
+        "description": "Deltek / ERP Accounting Software & Recruiting Ads",
+        "pool": "ga",
+        "amountCents": 11800000,
+        "allowable": true,
+        "farCitation": "FAR 31.205-34"
+      },
+      {
+        "id": "c_un1",
+        "accountCode": "9110",
+        "description": "Client Sporting Events, Holiday Party & Entertainment",
+        "pool": "ga",
+        "amountCents": 4650000,
+        "allowable": false,
+        "farCitation": "FAR 31.205-14"
+      },
+      {
+        "id": "c_un2",
+        "accountCode": "9120",
+        "description": "Alcoholic Beverages at Dinners & Conferences",
+        "pool": "ga",
+        "amountCents": 1420000,
+        "allowable": false,
+        "farCitation": "FAR 31.205-51"
+      },
+      {
+        "id": "c_un3",
+        "accountCode": "9130",
+        "description": "Federal Lobbying Retainer & Political PAC Support",
+        "pool": "ga",
+        "amountCents": 6200000,
+        "allowable": false,
+        "farCitation": "FAR 31.205-22"
+      },
+      {
+        "id": "c_un4",
+        "accountCode": "9140",
+        "description": "Line of Credit Interest Expense & Commercial Bad Debts",
+        "pool": "ga",
+        "amountCents": 3840000,
+        "allowable": false,
+        "farCitation": "FAR 31.205-20 / 31.205-3"
+      },
+      {
+        "id": "c_un5",
+        "accountCode": "9150",
+        "description": "General Brand Advertising, PR & Late Filing Penalties",
+        "pool": "overhead_onsite",
+        "amountCents": 2950000,
+        "allowable": false,
+        "farCitation": "FAR 31.205-1 / 31.205-15"
+      },
+      {
+        "id": "c_cas405",
+        "accountCode": "9500",
+        "description": "Unallowable Direct Contract Travel Excess Over FTR Per Diem (Retained in G&A Base per CAS 405)",
+        "pool": "direct_unallowable",
+        "amountCents": 4800000,
+        "allowable": false,
+        "farCitation": "CAS 405 / FAR 31.205-46"
+      }
+    ],
+    "laborCategories": [
+      {
+        "id": "lc1",
+        "title": "Principal Systems Architect (Cleared TS/SCI)",
+        "site": "onsite",
+        "contractType": "CPFF",
+        "annualSalaryCents": 19200000,
+        "targetFeePct": 0.08,
+        "proposedHours": 1920
+      },
+      {
+        "id": "lc2",
+        "title": "Senior Cloud & DevSecOps Engineer",
+        "site": "onsite",
+        "contractType": "CPFF",
+        "annualSalaryCents": 15840000,
+        "targetFeePct": 0.08,
+        "proposedHours": 3840
+      },
+      {
+        "id": "lc3",
+        "title": "Cybersecurity Compliance Analyst III",
+        "site": "offsite",
+        "contractType": "TM",
+        "annualSalaryCents": 13440000,
+        "targetFeePct": 0.09,
+        "proposedHours": 1920
+      },
+      {
+        "id": "lc4",
+        "title": "Program Manager (PMP)",
+        "site": "onsite",
+        "contractType": "FFP",
+        "annualSalaryCents": 16800000,
+        "targetFeePct": 0.1,
+        "proposedHours": 960
+      }
+    ],
+    "provisionalRates": {
+      "fringeRate": 0.365,
+      "overheadOnsiteRate": 0.41,
+      "overheadOffsiteRate": 0.16,
+      "msHandlingRate": 0.04,
+      "gaRate": 0.185
+    },
+    "contracts": [
+      {
+        "id": "ct1",
+        "contractNumber": "W911QX-25-C-0041",
+        "agency": "U.S. Army DEVCOM",
+        "contractType": "CPFF",
+        "site": "onsite",
+        "directLaborCents": 185000000,
+        "subcontractsCents": 72000000,
+        "odcMaterialsCents": 21000000,
+        "fixedFeeCents": 31500000,
+        "cumulativeBilledCents": 0,
+        "autoBillAtProvisional": true
+      },
+      {
+        "id": "ct2",
+        "contractNumber": "FA8750-25-C-0118",
+        "agency": "USAF AFRL Rome",
+        "contractType": "CPFF",
+        "site": "offsite",
+        "directLaborCents": 98000000,
+        "subcontractsCents": 31000000,
+        "odcMaterialsCents": 14000000,
+        "fixedFeeCents": 15800000,
+        "cumulativeBilledCents": 238000000,
+        "autoBillAtProvisional": false
+      },
+      {
+        "id": "ct3",
+        "contractNumber": "47QTCA-25-D-0092",
+        "agency": "DHS CISA (GSA MAS)",
+        "contractType": "TM",
+        "site": "offsite",
+        "directLaborCents": 54000000,
+        "subcontractsCents": 22000000,
+        "odcMaterialsCents": 9500000,
+        "fixedFeeCents": 0,
+        "cumulativeBilledCents": 0,
+        "autoBillAtProvisional": true
+      },
+      {
+        "id": "ct4",
+        "contractNumber": "N00178-25-F-4410",
+        "agency": "NAVSEA SeaPort-NxG",
+        "contractType": "FFP",
+        "site": "onsite",
+        "directLaborCents": 43000000,
+        "subcontractsCents": 0,
+        "odcMaterialsCents": 5500000,
+        "fixedFeeCents": 9800000,
+        "cumulativeBilledCents": 0,
+        "autoBillAtProvisional": true
+      }
+    ],
+    "sf1408Items": [
+      {
+        "id": "sf1",
+        "criterion": "Segregation of Direct Costs from Indirect Costs",
+        "farRef": "SF 1408 Sec 2.a · FAR 31.202 / 31.203",
+        "description": "Chart of Accounts cleanly separates Direct Contract Costs (5xxx) from Fringe (6xxx), Overhead (7xxx), and G&A (8xxx) pools.",
+        "status": "pass",
+        "remediation": "Restructure QuickBooks / Costpoint / Unanet COA into dedicated 5xxx Direct, 6xxx Fringe, 7xxx OH, and 8xxx G&A ranges."
+      },
+      {
+        "id": "sf2",
+        "criterion": "Accumulation of Costs Under General Ledger Control",
+        "farRef": "SF 1408 Sec 2.b · DFARS 252.242-7006(c)(2)",
+        "description": "Job-cost subledger ties monthly to the General Ledger trial balance with zero unreconciled suspense balances.",
+        "status": "pass",
+        "remediation": "Implement mandatory month-end Job Cost-to-GL reconciliation sign-off before issuing cost-reimbursable vouchers."
+      },
+      {
+        "id": "sf3",
+        "criterion": "Logical & Consistent Indirect Cost Allocation Method",
+        "farRef": "SF 1408 Sec 2.c · CAS 410 / FAR 31.203",
+        "description": "Indirect pools (Fringe, OH, M&S, G&A) use causal-beneficial allocation bases applied consistently across all contracts and periods.",
+        "status": "pass",
+        "remediation": "Document written Indirect Cost Allocation Policy specifying 2/3/4-tier pool boundaries and CAS 410 G&A base (TCI vs Value-Added)."
+      },
+      {
+        "id": "sf4",
+        "criterion": "Daily Timekeeping System with Employee & Supervisor Sign-Off",
+        "farRef": "SF 1408 Sec 2.d · DCAA CAM 5-900",
+        "description": "All direct and indirect staff record total hours daily by project/CLIN code with immutable audit trail and supervisor approval.",
+        "status": "pass",
+        "remediation": "Deploy DCAA-compliant daily timekeeping (Unanet, TSheets/Deltek, Clockify GovCon config) with written floor-check policy."
+      },
+      {
+        "id": "sf5",
+        "criterion": "Labor Distribution System Tied to Payroll Register",
+        "farRef": "SF 1408 Sec 2.e · DFARS 252.242-7006(c)(10)",
+        "description": "Gross payroll dollars are distributed proportionally to direct contracts and indirect pools matching approved timesheets (including uncompensated OT dilution if applicable).",
+        "status": "pass",
+        "remediation": "Automate biweekly labor distribution journal entries reconciling 100% of gross wages to Form 941 payroll registers."
+      },
+      {
+        "id": "sf6",
+        "criterion": "Interim (At Least Monthly) Determination of Contract Costs",
+        "farRef": "SF 1408 Sec 2.f · FAR 16.301-3",
+        "description": "Direct and applied indirect costs are posted to the job-cost ledger at least monthly so management monitors burn vs funding.",
+        "status": "pass",
+        "remediation": "Close indirect pools monthly and post provisional indirect allocations to each contract job-cost report by business day 10."
+      },
+      {
+        "id": "sf7",
+        "criterion": "Exclusion of FAR Part 31 Unallowable Costs (31.205)",
+        "farRef": "SF 1408 Sec 2.g · FAR 31.201-6 / CAS 405",
+        "description": "Expressly unallowable costs (alcohol, entertainment, lobbying, bad debts, interest, fines, excess exec comp > NDAA cap) are segregated in 9xxx unallowable GL accounts.",
+        "status": "in_progress",
+        "remediation": "Create dedicated 9xxx Unallowable GL accounts, train AP/expense approvers on FAR 31.205, and retain direct unallowables in G&A base per CAS 405."
+      },
+      {
+        "id": "sf8",
+        "criterion": "Cost Identification by Contract Line Item (CLIN) & Units",
+        "farRef": "SF 1408 Sec 2.h · DFARS 252.242-7006(c)(13)",
+        "description": "Project accounting tracks direct labor, ODCs, and subcontracts down to individual CLIN / ACRN / SLIN funding levels.",
+        "status": "pass",
+        "remediation": "Configure project/task WBS codes matching exact award CLINs and ACRNs before incurring first billable hour."
+      },
+      {
+        "id": "sf9",
+        "criterion": "Segregation of Preproduction / B&P / IR&D Costs",
+        "farRef": "SF 1408 Sec 2.i · FAR 31.205-18 / CAS 420",
+        "description": "Bid & Proposal (B&P) and Independent R&D (IR&D) are tracked in separate indirect project codes within G&A rather than charged to active contracts.",
+        "status": "pass",
+        "remediation": "Establish dedicated B&P and IR&D project codes in the G&A pool with separate timesheet charge codes."
+      },
+      {
+        "id": "sf10",
+        "criterion": "Billings Reconciled to Cost Ledger & Limitation of Funds",
+        "farRef": "SF 1408 Sec 2.j · FAR 52.232-20 / 52.232-22",
+        "description": "WAWF / IPP vouchers reconcile to job-cost totals, apply current approved Provisional Billing Rates, and trigger 75% Limitation of Funds alerts.",
+        "status": "in_progress",
+        "remediation": "Implement monthly WAWF-to-Job-Cost reconciliation and automated 75% funding burn alerts for Contracting Officer notice."
+      }
+    ]
+  }
+}

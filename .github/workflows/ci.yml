@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18, 20, 22]
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run unit & CLI tests
+        run: npm test
+      - name: Smoke-test CLI flags
+        run: |
+          node bin/cli.mjs --version
+          node bin/cli.mjs --help > /dev/null
+          node bin/cli.mjs --demo --json > /dev/null
+          node bin/cli.mjs sample cyber_4tier_va | node bin/cli.mjs report --input - --json > /dev/null
